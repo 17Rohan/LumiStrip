@@ -2,7 +2,7 @@
 
 **I turned an old four-foot LED batten into a Wi-Fi light that reacts to Spotify.** The ESP32-C3 inside the housing drives the LEDs and serves the controls directly to my phone. A Windows companion sends the music level over my home network.
 
-![My four-foot batten held horizontally with the blue and cyan LEDs lit in the centre](docs/photos/handheld.webp)
+![My four-foot batten held horizontally with the blue and cyan LEDs lit in the centre](docs/photos/handheld.png)
 
 [Build and setup](docs/SETUP.md) · [How the messages work](docs/PROTOCOL.md) · [20-second firmware simulation](docs/firmware-demo.mp4) · [Photo carousel](docs/build-story.pdf)
 
@@ -11,8 +11,8 @@
 I stuck a WS2811 strip rated at 60 LEDs per metre along the face of a used batten and tucked the ESP32-C3 Super Mini inside. I reused a USB cable from an old mouse with a 5 V, 2 A wall adapter. The laptop only needs a network connection during normal operation.
 
 <p align="center">
-  <img src="docs/photos/batten.webp" height="350" alt="Unlit WS2811 strip attached along the original white batten">
-  <img src="docs/photos/lit.webp" height="350" alt="The same batten standing upright, lit blue, cyan and violet">
+  <img src="docs/photos/batten.png" height="350" alt="Unlit WS2811 strip attached along the original white batten">
+  <img src="docs/photos/lit.png" height="350" alt="The same batten standing upright, lit blue, cyan and violet">
 </p>
 
 *The photos show my physical prototype. The video uses the firmware renderer with an original demo track. It illustrates the effects independently of the physical LED count.*
