@@ -1,0 +1,25 @@
+# Local configuration and credentials
+Secrets.h
+secrets.h
+.env
+.env.*
+# Compiled output and developer files
+*.bin
+*.elf
+*.hex
+*.map
+*.exe
+*.pdb
+*.o
+*.obj
+*.user
+build/
+out/
+.vs/
+.vscode/
+.pio/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
